@@ -1,0 +1,28 @@
+{
+  "name": "doing-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env.azure --import tsx src/app.tsx",
+    "test": "node --import tsx --test test/*.test.ts",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@langchain/openai": "^1.0.0",
+    "ink": "^6.0.0",
+    "ink-text-input": "^6.0.0",
+    "langchain": "^1.0.0",
+    "react": "^19.0.0",
+    "tsx": "^4.0.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.9.0"
+  }
+}
