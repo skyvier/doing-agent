@@ -188,7 +188,8 @@ export class Doing {
         const start = timestamp(new Date(entry.date));
         const end = entry.end_date && timestamp(new Date(entry.end_date));
         if (edit.action === "finish" && time > start) {
-          await this.run(["finish", ...selector, "--update", `--at=${time}`, "1"]);
+          // The explicit finish time answers Doing's long-duration confirmation.
+          await this.run(["finish", ...selector, "--update", `--at=${time}`, "1"], true);
         } else if (edit.action === "set_start" && (!end || time < end)) {
           await this.run(["reset", ...selector, "--no-resume", time]);
         } else if (edit.action === "set_interval") {

@@ -9,6 +9,10 @@ after edits and every 30 seconds.
 Install Node.js 22.18 or newer and have `doing` on your PATH. The adapter has
 been tested with Doing 2.1.88.
 
+On Apple Silicon Macs and 64-bit ARM or x86 Linux, run `nix develop` to get
+Node.js 22, Doing, Git, Gitleaks, and actionlint before running the npm commands
+below.
+
 ```sh
 npm ci
 npm start
@@ -54,6 +58,7 @@ open entries started today. Overlapping entries each contribute their time.
 ## Test
 
 ```sh
+npm run lint
 npm run check
 npm test
 ```

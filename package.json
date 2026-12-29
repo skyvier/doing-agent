@@ -9,7 +9,8 @@
   "scripts": {
     "start": "node --env-file-if-exists=.env.azure --import tsx src/app.tsx",
     "test": "node --import tsx --test test/*.test.ts",
-    "check": "tsc --noEmit"
+    "check": "tsc --noEmit",
+    "lint": "eslint src test --max-warnings=0"
   },
   "dependencies": {
     "@langchain/openai": "^1.0.0",
@@ -23,6 +24,8 @@
   "devDependencies": {
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
-    "typescript": "^5.9.0"
+    "eslint": "^10.16.0",
+    "typescript": "^5.9.0",
+    "typescript-eslint": "^8.74.0"
   }
 }
